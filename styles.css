@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: sans-serif;
+  overflow: hidden;
+}
+
+.escena {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+svg {
+  position: absolute;
+  left: 10%;
+  top: 30%;
+  width: 120px;
+}
+
+.flecha {
+  position: absolute;
+  font-size: 26px;
+  color: red;
+  transition: transform 2s linear, opacity 2s ease;
+}
+
+.corazon-grande {
+  position: absolute;
+  top: 30%;
+  left: 60%;
+  transform: translate(-50%, -50%) scale(0.2);
+  font-size: 60px;
+  color: red;
+  transition: transform 0.3s ease;
+}
+
+.mensaje {
+  position: absolute;
+  top: 55%;
+  left: 60%;
+  transform: translateX(-50%);
+  font-size: 24px;
+  color: red;
+  text-align: center;
+  line-height: 1.4;
+}
